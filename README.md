@@ -62,6 +62,10 @@ Documento **non ufficiale**, non affiliato né approvato da Behringer o Music Tr
 
 Hai trovato un errore, una funzione descritta male o un comportamento diverso sul tuo firmware? Apri una **[Issue](../../issues)** indicando la pagina e, se possibile, la versione del firmware. Proposte di patch d’esempio sono benvenute.
 
+## Altre lingue
+
+Questi appunti sono disponibili anche in inglese, con il titolo *Behringer CRAVE Notes*: [notes-crave](https://github.com/xBraynSynth/notes-crave).
+
 ## Versioni
 
 - **1.2** – dicembre 2026 – nuova impostazione di caratteri e stili del testo; figure in scala di grigi, adatte alla stampa in bianco e nero.
