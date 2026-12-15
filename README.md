@@ -3,12 +3,12 @@
 **Guida non ufficiale in italiano al sintetizzatore semi-modulare Behringer CRAVE**
 
 [![Licenza: CC BY-NC-SA 4.0](https://img.shields.io/badge/Licenza-CC%20BY--NC--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.it)
-![Versione](https://img.shields.io/badge/versione-1.1-blue.svg)
+![Versione](https://img.shields.io/badge/versione-1.2-blue.svg)
 ![Lingua](https://img.shields.io/badge/lingua-italiano-green.svg)
 
 Il Quick Start Guide fornito con il CRAVE è essenziale e, nella versione italiana, spesso poco chiaro. Questi appunti nascono per colmare il vuoto: una guida che spiega **cosa fa ogni controllo, perché suona in quel modo e come usarlo**, con schemi, grafici, esperimenti pratici e 33 preset pronti da suonare.
 
-📄 **[Scarica il PDF](appunti-crave-12-2026_rev-1.1.pdf)** (A4, 89 pagine, stampabile fronte/retro, con segnalibri e indice cliccabile)
+📄 **[Scarica il PDF](appunti-crave-12-2026_rev-1.2.pdf)** (A4, 89 pagine, stampabile fronte/retro, con segnalibri e indice cliccabile)
 
 ---
 
@@ -64,6 +64,7 @@ Hai trovato un errore, una funzione descritta male o un comportamento diverso su
 
 ## Versioni
 
+- **1.2** – dicembre 2026 – nuova impostazione di caratteri e stili del testo; figure in scala di grigi, adatte alla stampa in bianco e nero.
 - **1.1** – dicembre 2026 – aggiunta l’appendice **Glossario** con i termini tecnici usati negli appunti.
 - **1.0** – novembre 2026 – prima pubblicazione.
 
