@@ -68,7 +68,7 @@ Questi appunti sono disponibili anche in inglese, con il titolo *Behringer CRAVE
 
 ## Versioni
 
-- **1.3.2** – dicembre 2026 – corretta a pagina 2 la didascalia del secondo grafico PWM: **WIDTH 75%** invece di 10%.
+- **1.3.2** – dicembre 2026 – corretta a pagina 2 la didascalia del secondo grafico PWM: **WIDTH 75%** invece di 10%, suono nasale invece di metallico.
 - **1.3** – dicembre 2026 – aggiunta in appendice la **tabella delle trasposizioni**: per ogni tasto premuto, l’intervallo e le 13 note risultanti.
 - **1.2** – dicembre 2026 – nuova impostazione di caratteri e stili del testo; figure in scala di grigi, adatte alla stampa in bianco e nero.
 - **1.1** – dicembre 2026 – aggiunta l’appendice **Glossario** con i termini tecnici usati negli appunti.
